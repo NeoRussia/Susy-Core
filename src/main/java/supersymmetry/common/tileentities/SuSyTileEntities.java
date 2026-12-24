@@ -19,6 +19,7 @@ public class SuSyTileEntities {
         GameRegistry.registerTileEntity(TileEntityFlare.class, susyId("flare"));
         GameRegistry.registerTileEntity(TileEntitySpeaker.class, susyId("speaker"));
         GameRegistry.registerTileEntity(TileEntitySpeakerBroadcast.class, susyId("speaker_broadcast"));
+        GameRegistry.registerTileEntity(TileEntityLamp.class, susyId("lamp"));
         GameRegistry.registerTileEntity(TileEntityTanklessFluidPipe.class, susyId("tankless_fluid_pipe"));
         GameRegistry.registerTileEntity(TileEntityTanklessFluidPipeTickable.class,
                 susyId("tankless_fluid_pipe_tickable"));

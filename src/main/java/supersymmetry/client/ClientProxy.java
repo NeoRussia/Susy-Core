@@ -73,6 +73,7 @@ import supersymmetry.api.recipes.catalysts.CatalystInfo;
 import supersymmetry.api.util.RenderMaskManager;
 import supersymmetry.api.util.SuSyUtility;
 import supersymmetry.client.audio.ClientSoundScheduler;
+import supersymmetry.client.audio.LampClientManager;
 import supersymmetry.client.event.ActiveFluidVisualHandler;
 import supersymmetry.client.event.MissingModelCreator;
 import supersymmetry.client.renderer.block.FlammableAirModelLoader;
@@ -94,6 +95,7 @@ import supersymmetry.common.item.behavior.PipeNetWalkerBehavior;
 import supersymmetry.common.network.CPacketRocketLaunch;
 import supersymmetry.common.network.SPacketSpeakerAudio;
 import supersymmetry.common.network.SpeakerCodec;
+import supersymmetry.common.tileentities.TileEntityLamp;
 import supersymmetry.loaders.SuSyFluidTooltipLoader;
 import supersymmetry.loaders.SuSyIRLoader;
 
@@ -125,6 +127,16 @@ public class ClientProxy extends CommonProxy {
         SuSyFluidTooltipLoader.registerTooltips();
         MinecraftForge.EVENT_BUS.register(DustFogRenderer.class);
         MinecraftForge.EVENT_BUS.register(ClientSoundScheduler.class);
+    }
+
+    @Override
+    public void onLampLoaded(TileEntityLamp te) {
+        LampClientManager.register(te);
+    }
+
+    @Override
+    public void onLampInvalidated(TileEntityLamp te) {
+        LampClientManager.unregister(te);
     }
 
     @Override

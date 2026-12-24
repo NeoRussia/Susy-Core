@@ -66,6 +66,7 @@ import supersymmetry.common.item.behavior.HyperDefoliantBehavior;
 import supersymmetry.common.materials.SusyMaterials;
 import supersymmetry.common.pipelike.tanklessfluid.ItemBlockTanklessFluidPipe;
 import supersymmetry.common.potion.PotionDropPodSickness;
+import supersymmetry.common.tileentities.TileEntityLamp;
 import supersymmetry.common.world.SuSyBiomes;
 import supersymmetry.common.world.SuSyDimensions;
 import supersymmetry.common.world.biome.BiomeLunarHighlands;
@@ -86,6 +87,12 @@ public class CommonProxy {
         Particles.register();
         CelestialObjects.init();
     }
+
+    /** Client-side hook: a lamp tile entity was loaded. */
+    public void onLampLoaded(TileEntityLamp te) {}
+
+    /** Client-side hook: a lamp tile entity was unloaded or invalidated. */
+    public void onLampInvalidated(TileEntityLamp te) {}
 
     /**
      * Checks for a canary file in the config directory and deletes it if found.

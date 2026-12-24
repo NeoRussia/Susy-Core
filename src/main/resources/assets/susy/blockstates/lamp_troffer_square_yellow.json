@@ -1,0 +1,38 @@
+{
+  "forge_marker": 1,
+  "variants": {
+    "inventory": {
+      "model": "susy:lamp/troffer_square/yellow_unlit_side"
+    },
+    "facing=north,lit=false": {
+      "model": "susy:lamp/troffer_square/yellow_unlit_side"
+    },
+    "facing=east,lit=false": {
+      "model": "susy:lamp/troffer_square/yellow_unlit_side",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "susy:lamp/troffer_square/yellow_unlit_side",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "susy:lamp/troffer_square/yellow_unlit_side",
+      "y": 270
+    },
+    "facing=north,lit=true": {
+      "model": "susy:lamp/troffer_square/yellow_lit_side"
+    },
+    "facing=east,lit=true": {
+      "model": "susy:lamp/troffer_square/yellow_lit_side",
+      "y": 90
+    },
+    "facing=south,lit=true": {
+      "model": "susy:lamp/troffer_square/yellow_lit_side",
+      "y": 180
+    },
+    "facing=west,lit=true": {
+      "model": "susy:lamp/troffer_square/yellow_lit_side",
+      "y": 270
+    }
+  }
+}

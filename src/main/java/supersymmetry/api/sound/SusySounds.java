@@ -21,6 +21,9 @@ public class SusySounds {
     public static SoundEvent ARTILLERY_SHOT_FAR;
     public static SoundEvent ARTILLERY_IMPACT_NEAR;
     public static SoundEvent ARTILLERY_IMPACT_FAR;
+    public static SoundEvent LAMP_FLUORESCENT_START;
+    public static SoundEvent LAMP_FLUORESCENT_FLICKER;
+    public static SoundEvent LAMP_FLUORESCENT_HUM;
 
     public static void registerSounds() {
         ROCKET_LOOP = registerSound("entity.rocket_loop");
@@ -36,6 +39,9 @@ public class SusySounds {
         ARTILLERY_SHOT_FAR = registerSound("block.artillery.shot.far");
         ARTILLERY_IMPACT_NEAR = registerSound("block.artillery.impact.near");
         ARTILLERY_IMPACT_FAR = registerSound("block.artillery.impact.far");
+        LAMP_FLUORESCENT_START = registerSound("block.lamp.fluorescent.start");
+        LAMP_FLUORESCENT_FLICKER = registerSound("block.lamp.fluorescent.flicker");
+        LAMP_FLUORESCENT_HUM = registerSound("block.lamp.fluorescent.hum");
     }
 
     private static SoundEvent registerSound(String soundNameIn) {

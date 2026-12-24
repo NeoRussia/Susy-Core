@@ -1,0 +1,91 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "susy:blocks/lamp/troffer_glazed_square_on_orange",
+    "all": "susy:blocks/lamp/troffer_glazed_square_on_orange",
+    "bloom": "susy:blocks/lamp/troffer_glazed_square_on_orange_bloom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#all",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#all",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#all",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#all",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#all",
+          "cullface": "west",
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#all",
+          "cullface": "east",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bloom",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#bloom",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#bloom",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#bloom",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#bloom",
+          "cullface": "west",
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#bloom",
+          "cullface": "east",
+          "rotation": 90
+        }
+      },
+      "shade": false
+    }
+  ]
+}

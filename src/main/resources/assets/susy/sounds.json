@@ -115,5 +115,32 @@
         "stream" : false
       }
     ]
+  },
+  "block.lamp.fluorescent.start" : {
+    "category" : "block",
+    "sounds" : [
+      {
+        "name" : "susy:fluorescent_start",
+        "stream" : false
+      }
+    ]
+  },
+  "block.lamp.fluorescent.flicker" : {
+    "category" : "block",
+    "sounds" : [
+      {
+        "name" : "susy:fluorescent_flicker",
+        "stream" : false
+      }
+    ]
+  },
+  "block.lamp.fluorescent.hum" : {
+    "category" : "block",
+    "sounds" : [
+      {
+        "name" : "susy:fluorescent_hum",
+        "stream" : false
+      }
+    ]
   }
 }
